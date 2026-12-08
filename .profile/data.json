@@ -1,0 +1,435 @@
+{
+ "key": "cdd79e8e",
+ "stars": 3,
+ "contributions": 379,
+ "repos": 25,
+ "followers": 42,
+ "languages": [
+  [
+   "Jupyter Notebook",
+   699111
+  ],
+  [
+   "JavaScript",
+   395768
+  ],
+  [
+   "Python",
+   286753
+  ],
+  [
+   "HTML",
+   264318
+  ],
+  [
+   "CSS",
+   90844
+  ],
+  [
+   "C++",
+   10133
+  ],
+  [
+   "TypeScript",
+   3707
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "InboxCFO",
+   "url": "https://github.com/ravish0409/InboxCFO",
+   "text": "Inbox CFO - an AI agent that reads your inbox, turns receipts, bills and renewals into a live finance dashboard, flags duplicate subscriptions and savings, and answers questions like \"When does my car insurance expire?\" — every answer traced to its source email.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "fastapi",
+    "financial-data",
+    "python",
+    "react"
+   ]
+  },
+  {
+   "name": "Sales-Data-Dashboard",
+   "url": "https://github.com/ravish0409/Sales-Data-Dashboard",
+   "text": "An interactive Python application visualizing sales data using Tkinter and Matplotlib.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "easeJourney",
+   "url": "https://github.com/ravish0409/easeJourney",
+   "text": "A comprehensive travel website that integrates local information, e-commerce, and more using Node.js, React, and MySQL",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "gen-ai",
+   "url": "https://github.com/ravish0409/gen-ai",
+   "text": "Automated Interview System using streamlit and openAI API",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "LawSathi",
+   "url": "https://github.com/ravish0409/LawSathi",
+   "text": "Provides information on all laws and crime case studies, and lets you know which sections may apply to your case.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "UnDivine",
+   "url": "https://github.com/ravish0409/UnDivine",
+   "text": "Django project || meme page || here people can share memes among the group with tags so it makes more relevant to people || this page mainly school and college students.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "InboxCFO",
+   "url": "https://github.com/ravish0409/InboxCFO",
+   "text": "Inbox CFO - an AI agent that reads your inbox, turns receipts, bills and renewals into a live finance dashboard, flags duplicate subscriptions and savings, and answers questions like \"When does my car insurance expire?\" — every answer traced to its source email.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "fastapi",
+    "financial-data",
+    "python",
+    "react"
+   ]
+  },
+  {
+   "name": "DSA",
+   "url": "https://github.com/ravish0409/DSA",
+   "text": "My NeetCode.io problem submissions",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "blender-mcp",
+   "url": "https://github.com/ravish0409/blender-mcp",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ZenPolicy",
+   "url": "https://github.com/ravish0409/ZenPolicy",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "PyQlikJupyter",
+   "url": "https://github.com/ravish0409/PyQlikJupyter",
+   "text": "Running python against Qlik-Core in a Jupyter notebook using Docker",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ravish0409",
+   "url": "https://github.com/ravish0409/ravish0409",
+   "text": "Ravish",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "TeamTrack",
+   "url": "https://github.com/ravish0409/TeamTrack",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "gen-ai",
+   "url": "https://github.com/ravish0409/gen-ai",
+   "text": "Automated Interview System using streamlit and openAI API",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Sales-Data-Dashboard",
+   "url": "https://github.com/ravish0409/Sales-Data-Dashboard",
+   "text": "An interactive Python application visualizing sales data using Tkinter and Matplotlib.",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "nexus",
+   "url": "https://github.com/ravish0409/nexus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "node-react-ecommerce",
+   "url": "https://github.com/ravish0409/node-react-ecommerce",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "course",
+   "url": "https://github.com/ravish0409/course",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "easeJourney",
+   "url": "https://github.com/ravish0409/easeJourney",
+   "text": "A comprehensive travel website that integrates local information, e-commerce, and more using Node.js, React, and MySQL",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "assignments",
+   "url": "https://github.com/ravish0409/assignments",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "LawSathi",
+   "url": "https://github.com/ravish0409/LawSathi",
+   "text": "Provides information on all laws and crime case studies, and lets you know which sections may apply to your case.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "chatbot",
+   "url": "https://github.com/ravish0409/chatbot",
+   "text": "the recruitment portal website",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "codsoft",
+   "url": "https://github.com/ravish0409/codsoft",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "recruitment_portal",
+   "url": "https://github.com/ravish0409/recruitment_portal",
+   "text": "codsoft first assignment",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "UnDivine",
+   "url": "https://github.com/ravish0409/UnDivine",
+   "text": "Django project || meme page || here people can share memes among the group with tags so it makes more relevant to people || this page mainly school and college students.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "leetcode_problems",
+   "url": "https://github.com/ravish0409/leetcode_problems",
+   "text": "i am doing some DSA quetions, topic wise from leetcode ( https://leetcode.com/rav01/ ).",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "web_projects",
+   "url": "https://github.com/ravish0409/web_projects",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hackathon2023",
+   "url": "https://github.com/ravish0409/hackathon2023",
+   "text": "backend for hackathon",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "django-tutorial-project",
+   "url": "https://github.com/ravish0409/django-tutorial-project",
+   "text": "This is a GitHub repository that contains a project created while learning Django. Django is a Python web framework that is commonly used to develop dynamic web applications. The project was created to gain practical experience with the framework and learn the basics of building a web application using Django.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "quiz",
+   "url": "https://github.com/ravish0409/quiz",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Web-Dev-For-Beginners",
+   "url": "https://github.com/ravish0409/Web-Dev-For-Beginners",
+   "text": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
