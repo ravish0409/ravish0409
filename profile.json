@@ -27,18 +27,39 @@
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
-      { "icon": "location_on", "label": "New Delhi, India" },
-      { "icon": "psychology", "label": "AI/ML Engineer" },
-      { "icon": "rocket_launch", "label": "Founder, Nabzs" }
+      {
+        "icon": "location_on",
+        "label": "New Delhi, India"
+      },
+      {
+        "icon": "psychology",
+        "label": "AI/ML Engineer"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "Founder, Nabzs"
+      }
     ]
   },
   "about": {
     "title": "About me",
     "items": [
-      { "icon": "smart_toy", "label": "LLM apps, RAG & AI agents" },
-      { "icon": "description", "label": "Document AI & OCR automation" },
-      { "icon": "android", "label": "Building Nabzs, an AI health app" },
-      { "icon": "verified", "label": "Claude Certified Architect" }
+      {
+        "icon": "smart_toy",
+        "label": "LLM apps, RAG & AI agents"
+      },
+      {
+        "icon": "description",
+        "label": "Document AI & OCR automation"
+      },
+      {
+        "icon": "android",
+        "label": "Building Nabzs, an AI health app"
+      },
+      {
+        "icon": "verified",
+        "label": "Claude Certified Architect"
+      }
     ]
   },
   "stack": {
@@ -47,29 +68,68 @@
       {
         "title": "Languages",
         "items": [
-          { "icon": "brand:python", "label": "Python" },
-          { "icon": "brand:typescript", "label": "TypeScript" },
-          { "icon": "brand:kotlin", "label": "Kotlin" },
-          { "icon": "brand:cplusplus", "label": "C++" }
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          }
         ]
       },
       {
         "title": "AI",
         "items": [
-          { "icon": "brand:langchain", "label": "LangChain" },
-          { "icon": "brand:claude", "label": "Claude" },
-          { "icon": "brand:googlegemini", "label": "Gemini" },
-          { "icon": "brand:huggingface", "label": "Hugging Face" }
+          {
+            "icon": "brand:langchain",
+            "label": "LangChain"
+          },
+          {
+            "icon": "brand:claude",
+            "label": "Claude"
+          },
+          {
+            "icon": "brand:googlegemini",
+            "label": "Gemini"
+          },
+          {
+            "icon": "brand:huggingface",
+            "label": "Hugging Face"
+          }
         ]
       },
       {
         "title": "Build & ship",
         "items": [
-          { "icon": "brand:fastapi", "label": "FastAPI" },
-          { "icon": "brand:react", "label": "React" },
-          { "icon": "brand:nextdotjs", "label": "Next.js" },
-          { "icon": "brand:docker", "label": "Docker" },
-          { "icon": "brand:firebase", "label": "Firebase" }
+          {
+            "icon": "brand:fastapi",
+            "label": "FastAPI"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:firebase",
+            "label": "Firebase"
+          }
         ]
       }
     ]
@@ -122,10 +182,26 @@
   },
   "socials": {
     "items": [
-      { "icon": "brand:x", "url": "https://x.com/ravish0409" },
-      { "icon": "language", "url": "https://ravish.fun" },
-      { "icon": "brand:gmail", "url": "mailto:ravishk399@gmail.com" },
-      { "icon": "favorite", "url": "https://nabzs.com" }
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/ravish0409"
+      },
+      {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/isro"
+      },
+      {
+        "icon": "language",
+        "url": "https://ravish.fun"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:ravishk399@gmail.com"
+      },
+      {
+        "icon": "favorite",
+        "url": "https://nabzs.com"
+      }
     ],
     "variant": "chip",
     "fill": "tonal",
@@ -133,8 +209,18 @@
   },
   "buttons": {
     "items": [
-      { "icon": "language", "label": "ravish.fun", "url": "https://ravish.fun", "style": "filled" },
-      { "icon": "book_2", "label": "All repositories", "url": "", "style": "tonal" }
+      {
+        "icon": "language",
+        "label": "ravish.fun",
+        "url": "https://ravish.fun",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
     ],
     "card": false
   }
