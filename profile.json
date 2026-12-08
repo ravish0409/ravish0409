@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "login": "ravish0409",
+  "seed": "#7C4DFF",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "hi, I'm",
+    "name": "Ravish",
+    "subtitle": "I turn cutting-edge AI into production software",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      { "icon": "location_on", "label": "New Delhi, India" },
+      { "icon": "psychology", "label": "AI/ML Engineer" },
+      { "icon": "rocket_launch", "label": "Founder, Nabzs" }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      { "icon": "smart_toy", "label": "LLM apps, RAG & AI agents" },
+      { "icon": "description", "label": "Document AI & OCR automation" },
+      { "icon": "android", "label": "Building Nabzs, an AI health app" },
+      { "icon": "verified", "label": "Claude Certified Architect" }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:typescript", "label": "TypeScript" },
+          { "icon": "brand:kotlin", "label": "Kotlin" },
+          { "icon": "brand:cplusplus", "label": "C++" }
+        ]
+      },
+      {
+        "title": "AI",
+        "items": [
+          { "icon": "brand:langchain", "label": "LangChain" },
+          { "icon": "brand:claude", "label": "Claude" },
+          { "icon": "brand:googlegemini", "label": "Gemini" },
+          { "icon": "brand:huggingface", "label": "Hugging Face" }
+        ]
+      },
+      {
+        "title": "Build & ship",
+        "items": [
+          { "icon": "brand:fastapi", "label": "FastAPI" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:nextdotjs", "label": "Next.js" },
+          { "icon": "brand:docker", "label": "Docker" },
+          { "icon": "brand:firebase", "label": "Firebase" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "InboxCFO",
+      "gen-ai",
+      "easeJourney",
+      "LawSathi"
+    ],
+    "overrides": {
+      "InboxCFO": {
+        "text": "AI agent that turns your inbox into a live finance dashboard, with every answer traced to its source email.",
+        "icon": "account_balance_wallet"
+      },
+      "gen-ai": {
+        "text": "Automated interview system built with Streamlit and the OpenAI API.",
+        "icon": "record_voice_over"
+      },
+      "easeJourney": {
+        "text": "Travel website with local info and e-commerce, built on Node.js, React and MySQL.",
+        "icon": "travel_explore"
+      },
+      "LawSathi": {
+        "text": "Explains laws and case studies and suggests which sections may apply to your case.",
+        "icon": "gavel"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      { "icon": "brand:x", "url": "https://x.com/ravish0409" },
+      { "icon": "language", "url": "https://ravish.fun" },
+      { "icon": "brand:gmail", "url": "mailto:ravishk399@gmail.com" },
+      { "icon": "favorite", "url": "https://nabzs.com" }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      { "icon": "language", "label": "ravish.fun", "url": "https://ravish.fun", "style": "filled" },
+      { "icon": "book_2", "label": "All repositories", "url": "", "style": "tonal" }
+    ],
+    "card": false
+  }
+}
