@@ -1,5 +1,5 @@
 {
- "key": "ce9420df",
+ "key": "dfe6c66a",
  "stars": 3,
  "contributions": 380,
  "repos": 25,
@@ -128,15 +128,19 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 7
  },
  "pins": [
