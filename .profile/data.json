@@ -1,9 +1,9 @@
 {
- "key": "ac5b1c47",
+ "key": "78267adf",
  "stars": 3,
- "contributions": 380,
+ "contributions": 377,
  "repos": 25,
- "followers": 42,
+ "followers": 41,
  "languages": [
   [
    "Jupyter Notebook",
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
