@@ -1,5 +1,5 @@
 {
- "key": "348115c1",
+ "key": "cdfd3260",
  "stars": 3,
  "contributions": 376,
  "repos": 25,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
