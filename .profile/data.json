@@ -1,5 +1,5 @@
 {
- "key": "cdfd3260",
+ "key": "67794eff",
  "stars": 3,
  "contributions": 376,
  "repos": 25,
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
